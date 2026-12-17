@@ -7,7 +7,7 @@
 
 A Windows Forms desktop application and companion SQL Injection demonstration built for **CSC 2210: Object Oriented Programming 2 (Lab 09)** at AIUB (**Student ID: `25-63875-3`**). The system implements secure user registration, SHA-256 password hashing, role-based access control via runtime polymorphism (`SuperAdmin`, `ShopOwner`, and `Customer`), brute-force login lockout, and an interactive comparison between vulnerable string-concatenated SQL queries and safe parameterized queries.
 
-> **Demonstration Video:** [Watch the Full Lab 09 Walkthrough on YouTube](https://www.google.com/search?q=https%3A%2F%2Fyoutu.be%2FYOUR_VIDEO_ID_HERE) *(replace with your unlisted YouTube link)*
+> **Demonstration Video:** [Watch the Full Lab 09 Walkthrough on YouTube](https://youtu.be/5sLri6BdVvQ?si=UQnl_F6gMLlYczDY) *(replace with your unlisted YouTube link)*
 
 ---
 
