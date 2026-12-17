@@ -86,13 +86,9 @@ Lab09_25-63875-3/
 
 ## Screenshots
 
-1. `screenshots/login-lockout.png` — Login screen showing failed attempt counter (`attempt 1 of 3`) and options.
-2. `screenshots/register-validation.png` — Registration form with `ErrorProvider` validation icons and role selection.
-3. `screenshots/super-admin-dashboard.png` — Super Admin user directory with search, role/status filters, and Approve/Suspend buttons.
-4. `screenshots/sql-injection-demo.png` — SQL Injection demo showing `admin' --` payload and Unsafe vs. Safe login buttons.
-
 | Login & 3-Attempt Lockout | Registration & `ErrorProvider` |
-|:---: | :---: |
+| <img width="477" height="537" alt="Screenshot 2026-12-17 231508" src="https://github.com/user-attachments/assets/6843cf5d-0e03-47c9-8617-764ed38a9376" />
+ | :---: |
 |  |  |
 | *Login screen showing status checks and 3-attempt button lockout* | *Registration form with `ErrorProvider` icons and role selection* |
 
