@@ -86,7 +86,10 @@ Lab09_25-63875-3/
 
 ## Screenshots
 
-> **How to add your screenshots:** Create a `screenshots/` folder in the root of `Lab09_25-63875-3`, save PNG captures from your running app using the exact filenames below, and commit them alongside this `README.md`.
+1. `screenshots/login-lockout.png` — Login screen showing failed attempt counter (`attempt 1 of 3`) and options.
+2. `screenshots/register-validation.png` — Registration form with `ErrorProvider` validation icons and role selection.
+3. `screenshots/super-admin-dashboard.png` — Super Admin user directory with search, role/status filters, and Approve/Suspend buttons.
+4. `screenshots/sql-injection-demo.png` — SQL Injection demo showing `admin' --` payload and Unsafe vs. Safe login buttons.
 
 | Login & 3-Attempt Lockout | Registration & `ErrorProvider` |
 |:---: | :---: |
