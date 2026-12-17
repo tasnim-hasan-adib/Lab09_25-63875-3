@@ -89,8 +89,7 @@ Lab09_25-63875-3/
 > **How to add your screenshots:** Create a `screenshots/` folder in the root of `Lab09_25-63875-3`, save PNG captures from your running app using the exact filenames below, and commit them alongside this `README.md`.
 
 | Login & 3-Attempt Lockout | Registration & `ErrorProvider` |
-|<img width="477" height="537" alt="Screenshot 2026-12-17 231508" src="https://github.com/user-attachments/assets/d19bfc5c-96c2-41fb-9353-ec4795089eda" />
-
+|:---: | :---: |
 |  |  |
 | *Login screen showing status checks and 3-attempt button lockout* | *Registration form with `ErrorProvider` icons and role selection* |
 
