@@ -88,12 +88,15 @@ Lab09_25-63875-3/
 
 | Login & 3-Attempt Lockout | Registration & `ErrorProvider` |
 | <img width="477" height="537" alt="Screenshot 2026-12-17 231508" src="https://github.com/user-attachments/assets/6843cf5d-0e03-47c9-8617-764ed38a9376" />
- | :---: |
+ | <img width="502" height="615" alt="Screenshot 2026-12-17 231519" src="https://github.com/user-attachments/assets/51ce8b1f-d6d2-41f5-9ae5-43a69cad73e9" />
+|
 |  |  |
 | *Login screen showing status checks and 3-attempt button lockout* | *Registration form with `ErrorProvider` icons and role selection* |
 
 | Super Admin User Management | SQL Injection (`admin' --`) Comparison |
-| :---: | :---: |
+| <img width="1046" height="661" alt="Screenshot 2026-12-17 231541" src="https://github.com/user-attachments/assets/098a5117-da82-424a-86b6-19e7350f5594" />
+ | <img width="720" height="465" alt="Screenshot 2026-12-17 231626" src="https://github.com/user-attachments/assets/53eeafa3-5fb9-47b1-853d-48744b849937" />
+|
 |  |  |
 | *Search, Role/Status filters, and Approve/Suspend confirmation* | *Unsafe concatenation bypass vs. safe parameterized rejection* |
 
