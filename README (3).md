@@ -96,7 +96,6 @@ Lab09_25-63875-3/
 | :---: | :---: |
 | <img width="1046" height="661" alt="Screenshot 2026-12-17 231541" src="https://github.com/user-attachments/assets/ba4219d0-4fd2-497c-86eb-cdc9a2656771" />
  | <img width="720" height="465" alt="Screenshot 2026-12-17 231626" src="https://github.com/user-attachments/assets/7f60dbe9-0ca2-450a-9de7-9bee31d55785" />
- |
 | *Search, Role/Status filters, and Approve/Suspend confirmation* | *Unsafe concatenation bypass vs. safe parameterized rejection* |
 
 ---
