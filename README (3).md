@@ -94,7 +94,7 @@ Lab09_25-63875-3/
 | Super Admin User Management | SQL Injection (`admin' --`) Comparison |
 | :---: | :---: |
 | <img width="1046" height="661" alt="Screenshot 2026-12-17 231541" src="https://github.com/user-attachments/assets/a5297219-a0aa-4093-a623-fcb9921da87d" />
- <img width="720" height="465" alt="Screenshot 2026-12-17 231626" src="https://github.com/user-attachments/assets/9de9fac7-afa8-40f2-ac0f-f8785735d7d6" />
+ | <img width="720" height="465" alt="Screenshot 2026-12-17 231626" src="https://github.com/user-attachments/assets/9de9fac7-afa8-40f2-ac0f-f8785735d7d6" />
 | *User directory with Search, Role/Status filters, and Approve/Suspend* | *SQL Injection demo with `admin' --` payload and Unsafe/Safe actions* |
 
 ---
