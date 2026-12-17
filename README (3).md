@@ -86,17 +86,14 @@ Lab09_25-63875-3/
 ## Screenshots
 
 | Login & 3-Attempt Lockout | Registration & `ErrorProvider` |
-| <img width="477" height="537" alt="Screenshot 2026-12-17 231508" src="https://github.com/user-attachments/assets/6843cf5d-0e03-47c9-8617-764ed38a9376" />
- | <img width="502" height="615" alt="Screenshot 2026-12-17 231519" src="https://github.com/user-attachments/assets/51ce8b1f-d6d2-41f5-9ae5-43a69cad73e9" />
-|
-|  |  |
-| *Login screen showing status checks and 3-attempt button lockout* | *Registration form with `ErrorProvider` icons and role selection* |
+| :---: | :---: |
+| ![Login & 3-Attempt Lockout](screenshots/login-lockout.png) | ![Registration & ErrorProvider](screenshots/register-validation.png) |
+| *Login screen showing failed attempt counter and options* | *Registration form with `ErrorProvider` icons and role selection* |
 
 | Super Admin User Management | SQL Injection (`admin' --`) Comparison |
 | :---: | :---: |
-| <img width="1046" height="661" alt="Screenshot 2026-12-17 231541" src="https://github.com/user-attachments/assets/ba4219d0-4fd2-497c-86eb-cdc9a2656771" />
- | <img width="720" height="465" alt="Screenshot 2026-12-17 231626" src="https://github.com/user-attachments/assets/7f60dbe9-0ca2-450a-9de7-9bee31d55785" />
-| *Search, Role/Status filters, and Approve/Suspend confirmation* | *Unsafe concatenation bypass vs. safe parameterized rejection* |
+| ![Super Admin User Management](screenshots/super-admin-dashboard.png) | ![SQL Injection Comparison](screenshots/sql-injection-demo.png) |
+| *User directory with Search, Role/Status filters, and Approve/Suspend* | *SQL Injection demo with `admin' --` payload and Unsafe/Safe actions* |
 
 ---
 
